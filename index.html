@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+	<meta name="google-site-verification" content="28kPtu7nx0-bGrMu59iMvIfpYxNQHwOhtBjHhyoxGxE" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anwar | Digital Creator & Designer</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- External Style Sheet (style.css যুক্ত করা হয়েছে) -->
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Hind Siliguri', 'Plus Jakarta Sans', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-gradient-to-tr from-slate-50 via-blue-50/20 to-slate-100 text-slate-800 font-sans antialiased selection:bg-blue-600 selection:text-white overflow-x-hidden min-h-screen">
+
+    <!-- ব্যাকগ্রাউন্ডে ভাসমান সফট কালার বাবলস -->
+    <div class="fixed top-[-10%] left-[-10%] w-[500px] h-[500px] bg-gradient-to-tr from-blue-300/20 to-indigo-300/20 rounded-full blur-[120px] animate-float pointer-events-none"></div>
+    <div class="fixed bottom-[-10%] right-[-10%] w-[600px] h-[600px] bg-gradient-to-tr from-sky-300/20 to-teal-300/20 rounded-full blur-[140px] animate-float-reverse pointer-events-none"></div>
+
+    <!-- Header / Floating Island Navbar -->
+    <div class="container mx-auto px-4 md:px-6 pt-6 max-w-6xl relative z-[99999]">
+        <header class="bg-white/60 backdrop-blur-xl border border-white/80 rounded-3xl px-5 md:px-8 py-4 flex justify-between items-center shadow-[0_8px_30px_rgb(0,0,0,0.02)] relative z-[99999]">
+            <a href="#" class="text-2xl font-black tracking-tight bg-gradient-to-r from-blue-600 via-indigo-600 to-sky-500 bg-clip-text text-transparent">Anwar Hossain
+            </a>
+            
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex space-x-2 text-xs font-bold tracking-wider uppercase text-slate-500">
+                <a href="#home" class="menu-glass-touch px-4 py-2.5 rounded-xl border border-transparent hover:text-blue-600">হোম</a>
+                <a href="#portfolio" class="menu-glass-touch px-4 py-2.5 rounded-xl border border-transparent hover:text-blue-600">পোর্টফোলিও</a>
+                <a href="#contact" class="menu-glass-touch px-4 py-2.5 rounded-xl border border-transparent hover:text-blue-600">যোগাযোগ</a>
+            </nav>
+            
+            <div class="hidden md:block">
+                <a href="#contact" class="bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold text-xs px-5 py-3 rounded-2xl shadow-lg shadow-blue-600/15 transition-all duration-300 hover:scale-105 active:scale-95">
+                    যোগাযোগ করুন
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button (স্পষ্ট এবং ক্লিকেবল) -->
+            <button id="menu-btn" class="md:hidden w-11 h-11 flex items-center justify-center bg-white border border-slate-200/80 rounded-2xl text-slate-700 hover:text-blue-600 transition-all focus:outline-none relative z-[100000] shadow-sm active:scale-95" aria-label="Toggle Menu">
+                <i id="menu-icon" class="fa-solid fa-bars text-lg pointer-events-none"></i>
+            </button>
+
+            <!-- Mobile Dropdown Menu -->
+            <div id="mobile-menu" class="hidden fixed md:hidden top-[92px] left-4 w-[calc(100%-2rem)] bg-white/95 backdrop-blur-3xl border border-white/90 rounded-[32px] p-5 shadow-[0_24px_50px_rgba(31,38,135,0.15)] flex flex-col space-y-3.5 z-[99999] transition-all duration-300 transform scale-95 opacity-0 origin-top">
+                <a href="#home" class="mobile-link text-base font-bold text-slate-700 hover:text-blue-600 px-5 py-3.5 rounded-2xl border border-transparent hover:bg-blue-50/60 transition-all flex items-center gap-3"><i class="fa-solid fa-house text-sm text-slate-400"></i> হোম</a>
+                <a href="#portfolio" class="mobile-link text-base font-bold text-slate-700 hover:text-blue-600 px-5 py-3.5 rounded-2xl border border-transparent hover:bg-blue-50/60 transition-all flex items-center gap-3"><i class="fa-solid fa-briefcase text-sm text-slate-400"></i> পোর্টফোলিও</a>
+                <a href="#contact" class="mobile-link text-base font-bold text-slate-700 hover:text-blue-600 px-5 py-3.5 rounded-2xl border border-transparent hover:bg-blue-50/60 transition-all flex items-center gap-3"><i class="fa-solid fa-envelope text-sm text-slate-400"></i> যোগাযোগ</a>
+                <hr class="border-slate-100/80 my-1">
+                <a href="#contact" class="mobile-link w-full text-center bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-bold text-sm py-4 rounded-2xl shadow-md shadow-blue-600/10 block">
+                    যোগাযোগ করুন
+                </a>
+            </div>
+        </header>
+    </div>
+
+    <!-- Main Bento Grid Layout -->
+    <main class="container mx-auto px-4 md:px-6 py-12 max-w-6xl relative z-10">
+        <div id="home" class="grid grid-cols-1 md:grid-cols-12 gap-6">
+            
+            <!-- 1. Hero Bento -->
+            <div class="glass-card md:col-span-8 p-8 md:p-12 rounded-[36px] flex flex-col justify-between relative overflow-hidden">
+                <div class="absolute -right-10 -bottom-10 w-80 h-80 bg-gradient-to-br from-blue-400/10 to-indigo-400/10 rounded-full blur-3xl pointer-events-none"></div>
+                
+                <div class="space-y-6">
+                    <div class="inline-flex items-center gap-2 bg-blue-50/80 border border-blue-100 px-4 py-1.5 rounded-full text-xs font-bold text-blue-600 shadow-sm">
+                        <span class="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
+                        ডিজিটাল ক্রিয়েটর ও ডিজাইনার
+                    </div>
+                    <h1 class="text-4xl md:text-6xl font-black text-slate-900 tracking-tight leading-none">
+                        আমি <span class="bg-gradient-to-r from-blue-600 via-indigo-500 to-sky-500 bg-clip-text text-transparent">আনোয়ার হোসেন</span>
+                    </h1>
+                    <p class="text-slate-500 text-lg md:text-xl max-w-xl leading-relaxed">
+                        একজন বহুমুখী ডিজিটাল বিশেষজ্ঞ। ভিডিও এডিটিং, গ্রাফিক ও ওয়েব ডিজাইন, ডিজিটাল মার্কেটিং, অ্যান্ড্রয়েড অ্যাপ এবং এসইও (SEO) নিয়ে আমার ৮ বছরেরও বেশি কাজের অভিজ্ঞতা রয়েছে। <br><br>আমার কাজের পদ্ধতিতে সৃজনশীলতার সাথে কৌশলগত নিখুঁত পরিকল্পনার সমন্বয় ঘটে। আমি প্রতিটি প্রজেক্টকে একটি অনন্য সুযোগ হিসেবে দেখি, যার মাধ্যমে ব্যবসার প্রবৃদ্ধি নিশ্চিত করতে এবং প্রতিযোগিতামূলক বাজারে ব্র্যান্ডের অবস্থান দৃঢ় করতে আমি বিশেষায়িত ডিজিটাল সমাধান প্রদান করি। শ্রেষ্ঠত্বের প্রতি নিবেদিত থেকে, আমি আপনার ব্যবসার ডিজিটাল উপস্থিতিকে অনন্য উচ্চতায় নিয়ে যেতে প্রতিশ্রুতিবদ্ধ।
+                    </p>
+                </div>
+                
+                <div class="pt-10 flex flex-wrap gap-4">
+                    <a href="#portfolio" class="bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-7 py-4 rounded-2xl shadow-lg shadow-blue-600/20 transition-all duration-300 hover:scale-[1.03]">
+                        আমার কাজগুলো দেখুন &nbsp;<i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 2. Profile/Identity Bento -->
+            <div class="glass-card md:col-span-4 p-8 rounded-[36px] flex flex-col items-center justify-center text-center">
+                <div class="relative group">
+                    <div class="relative w-37 h-37 rounded-full border-4 border-white shadow-xl overflow-hidden bg-gradient-to-br from-blue-50 to-indigo-100 flex items-center justify-center mb-6 hover:border-blue-700 hover:shadow-xl hover:shadow-blue-600/5 transition-all duration-300">
+                        <img src="asset/anwar.png">
+                    </div>
+                </div>
+                <h3 class="text-xl font-extrabold text-slate-900">আনোয়ার হোসেন</h3>
+                <p class="text-sm font-semibold text-slate-400 mt-1">anwar.com.bd</p>
+                
+                <!-- সোশাল মিডিয়া লিংকস -->
+                <div class="flex gap-3 mt-6">
+                    <a href="https://www.facebook.com/ah5anwar" class="w-10 h-10 rounded-2xl bg-slate-50 border border-slate-100/50 flex items-center justify-center text-slate-400 hover:text-blue-600 hover:bg-blue-50 hover:border-blue-200 transition-all duration-300"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://github.com/anwarofficial" class="w-10 h-10 rounded-2xl bg-slate-50 border border-slate-100/50 flex items-center justify-center text-slate-400 hover:text-blue-600 hover:bg-blue-50 hover:border-blue-200 transition-all duration-300"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.behance.net/ah5anwar" class="w-10 h-10 rounded-2xl bg-slate-50 border border-slate-100/50 flex items-center justify-center text-slate-400 hover:text-blue-600 hover:bg-blue-50 hover:border-blue-200 transition-all duration-300"><i class="fa-brands fa-behance"></i></a>
+                    <a href="https://creativesit.com" class="w-10 h-10 rounded-2xl bg-slate-50 border border-slate-100/50 flex items-center justify-center text-slate-400 hover:text-blue-600 hover:bg-blue-50 hover:border-blue-200 transition-all duration-300"><i class="fa fa-globe"></i></a>
+                </div>
+            </div>
+
+            <!-- 3. Statistics Bento -->
+            <div class="glass-card md:col-span-4 p-8 rounded-[36px] flex flex-col justify-between">
+                <h4 class="text-xs font-bold tracking-wider text-blue-600 uppercase mb-6">এক নজরে</h4>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="p-4 stat-glass-card rounded-2xl">
+                        <span class="text-3xl font-black text-blue-600">১০+</span>
+                        <p class="text-[11px] text-slate-500 font-semibold mt-1">সফল প্রজেক্ট</p>
+                    </div>
+                    <div class="p-4 stat-glass-card rounded-2xl">
+                        <span class="text-3xl font-black text-blue-600">১০০%</span>
+                        <p class="text-[11px] text-slate-500 font-semibold mt-1">ক্লায়েন্ট সন্তুষ্টি</p>
+                    </div>
+                    <div class="p-4 stat-glass-card rounded-2xl">
+                        <span class="text-3xl font-black text-blue-600">২৪/৭</span>
+                        <p class="text-[11px] text-slate-500 font-semibold mt-1">সাপোর্ট ও যোগাযোগ</p>
+                    </div>
+                    <div class="p-4 stat-glass-card rounded-2xl">
+                        <span class="text-3xl font-black text-blue-600">নতুন</span>
+                        <p class="text-[11px] text-slate-500 font-semibold mt-1">ভাবনার ডিজাইন</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Projects Bento -->
+            <div id="portfolio" class="glass-card md:col-span-8 p-8 rounded-[36px] flex flex-col justify-between">
+                <div class="flex justify-between items-center mb-6">
+                    <h4 class="text-xs font-bold tracking-wider text-blue-600 uppercase">সাম্প্রতিক তৈরি করা প্রজেক্ট</h4>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <!-- প্রজেক্ট কার্ড ১ -->
+                    <div class="group relative bg-white/80 border border-white p-5 rounded-2xl hover:border-blue-700 hover:shadow-xl hover:shadow-blue-600/5 transition-all duration-300">
+                        <div class="w-12 h-12 rounded-xl bg-blue-500/10 flex items-center justify-center text-blue-600 mb-4 text-xl group-hover:scale-110 group-hover:bg-blue-600 group-hover:text-white transition-all duration-300">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                        </div>
+                        <h5 class="text-base font-extrabold text-slate-900 mb-1">স্মার্ট ভিলেজ কানেক্ট</h5>
+                        <p class="text-xs text-slate-500 leading-relaxed mb-4">একটি সম্পূর্ণ আধুনিক মোবাইল অ্যাপ ইন্টারফেস ডিজাইন, যা ব্যবহারকারীদের জন্য খুবই সহজ।</p>
+                        <a href="#" class="text-xs font-bold text-blue-600 group-hover:text-blue-700 flex items-center gap-1">
+                            ভিউ ডেমো <i class="fa-solid fa-arrow-trend-up text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                        </a>
+                    </div>
+
+                    <!-- প্রজেক্ট কার্ড ২ -->
+                    <div class="group relative bg-white/80 border border-white p-5 rounded-2xl hover:border-blue-700 hover:shadow-xl hover:shadow-blue-600/5 transition-all duration-300">
+                        <div class="w-12 h-12 rounded-xl bg-sky-500/10 flex items-center justify-center text-sky-600 mb-4 text-xl group-hover:scale-110 group-hover:bg-sky-600 group-hover:text-white transition-all duration-300">
+                            <i class="fa-solid fa-cloud"></i>
+                        </div>
+                        <h5 class="text-base font-extrabold text-slate-900 mb-1">ডাইনামিক সার্ভিস পোর্টাল</h5>
+                        <p class="text-xs text-slate-500 leading-relaxed mb-4">রিয়েল-টাইম API কানেক্টিভিটি সহ চমৎকার একটি লাইট-থিম ড্যাশবোর্ড ইন্টারফেস।</p>
+                        <a href="#" class="text-xs font-bold text-sky-600 group-hover:text-sky-700 flex items-center gap-1">
+                            ভিউ ডেমো <i class="fa-solid fa-arrow-trend-up text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Experience/Skills Bento -->
+            <div class="glass-card md:col-span-4 p-8 rounded-[36px] flex flex-col justify-between">
+                <h4 class="text-base font-bold tracking-tight text-blue-600 mb-6">দক্ষতা</h4>
+                <div class="space-y-4">
+                    <!-- Item 1: UI/UX Layout -->
+                    <div class="flex items-center gap-5 p-4 bg-slate-50/50 hover:bg-white hover:border-blue-700 hover:shadow-xl hover:shadow-blue-600/5 transition-all duration-300 border border-slate-100/80 rounded-[24px] transition-all duration-300 shadow-sm">
+                        <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-blue-600 text-2xl shrink-0">
+                            <i class="fa-solid fa-palette"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-base font-extrabold text-slate-900">UI/UX লেআউট</h5>
+                            <p class="text-xs text-slate-400 mt-0.5">ক্লিন এবং মডার্ন ইন্টারফেস</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 2: Tailwind CSS & Web -->
+                    <div class="flex items-center gap-5 p-4 bg-slate-50/50 hover:bg-white hover:border-blue-700 hover:shadow-xl hover:shadow-blue-600/5 transition-all duration-300 border border-slate-100/80 rounded-[24px] transition-all duration-300 shadow-sm">
+                        <div class="w-14 h-14 rounded-2xl bg-sky-50 flex items-center justify-center text-sky-600 text-2xl shrink-0">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-base font-extrabold text-slate-900">Tailwind CSS & Web</h5>
+                            <p class="text-xs text-slate-400 mt-0.5">সুপার ফাস্ট ফ্রন্ট-এন্ড কোড</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 3: API Connectivity -->
+                    <div class="flex items-center gap-5 p-4 bg-slate-50/50 hover:bg-white hover:border-blue-700 hover:shadow-xl hover:shadow-blue-600/5 transition-all duration-300 border border-slate-100/80 rounded-[24px] transition-all duration-300 shadow-sm">
+                        <div class="w-14 h-14 rounded-2xl bg-indigo-50 flex items-center justify-center text-indigo-600 text-2xl shrink-0">
+                            <i class="fa-solid fa-link"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-base font-extrabold text-slate-900">API কানেক্টিভিটি</h5>
+                            <p class="text-xs text-slate-400 mt-0.5">সহজ ও ডাইনামিক ডেটা লোড</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Contact Bento -->
+            <div id="contact" class="glass-card md:col-span-8 p-8 md:p-10 rounded-[36px] bg-gradient-to-tr from-white/90 via-white/50 to-blue-50/10">
+                <div class="grid md:grid-cols-12 gap-8 items-center">
+                    <div class="md:col-span-5 space-y-4">
+                        <h3 class="text-2xl md:text-3xl font-black text-slate-900 leading-tight">আপনার আইডিয়াকে বাস্তবে রূপ দিন!</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">যেকোনো প্রশ্ন, প্রজেক্ট বা ফ্রিল্যান্স কাজের জন্য নিচের ফর্মে একটি দ্রুত মেসেজ পাঠান। আমি অতি দ্রুত আপনার সাথে যোগাযোগ করব।</p>
+                    </div>
+                    <form class="md:col-span-7 grid grid-cols-1 gap-4">
+                        <div class="grid grid-cols-2 gap-4">
+                            <input type="text" class="bg-white/80 border border-slate-100 rounded-2xl px-4 py-4 text-sm text-slate-800 focus:border-blue-500 focus:bg-white outline-none transition duration-300 shadow-sm hover:border-blue-700 hover:shadow-xl hover:shadow-blue-600/5 transition-all duration-300" placeholder="আপনার নাম" required>
+                            <input type="email" class="bg-white/80 border border-slate-100 rounded-2xl px-4 py-4 text-sm text-slate-800 focus:border-blue-500 focus:bg-white outline-none transition duration-300 shadow-sm hover:border-blue-700 hover:shadow-xl hover:shadow-blue-600/5 transition-all duration-300" placeholder="আপনার ইমেইল" required>
+                        </div>
+                        <textarea class="bg-white/80 border border-slate-100 rounded-2xl px-4 py-4 text-sm text-slate-800 focus:border-blue-500 focus:bg-white outline-none transition duration-300 resize-none shadow-sm hover:border-blue-700 hover:shadow-xl hover:shadow-blue-600/5 transition-all duration-300" rows="3" placeholder="প্রজেক্ট বা বার্তাটি লিখুন..." required></textarea>
+                        <button type="submit" class="bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold text-sm py-4 rounded-2xl transition-all duration-300 shadow-lg shadow-blue-600/10 hover:shadow-blue-600/20 hover:scale-[1.01]">
+                            মেসেজ পাঠান &nbsp;<i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/80 bg-white/40 backdrop-blur-xl py-12 md:py-16 mt-20 relative z-10 overflow-hidden">
+        <div class="container mx-auto px-4 sm:px-6 max-w-6xl">
+            <!-- Footer Main Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-y-10 gap-x-8 pb-12 text-center sm:text-left">
+                
+                <!-- Brand Column -->
+                <div class="col-span-1 sm:col-span-2 lg:col-span-4 space-y-5">
+                    <h2 class="text-2xl font-black tracking-tight bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent inline-block"> Anwar Hossain AH5
+                    </h2>
+                    <p class="text-slate-500 text-sm leading-relaxed max-w-sm mx-auto sm:mx-0">
+                        অত্যন্ত আধুনিক ডিজাইন প্রিন্সিপাল এবং ক্লিন ডেভেলপমেন্ট কনসেপ্টের এক নিখুঁত ফিউশন। আপনার চমৎকার চিন্তাকে কোডিং ও ডিজাইনে ফুটিয়ে তোলাই আমার লক্ষ্য।
+                    </p>
+               <!-- সোশাল মিডিয়া লিংকস -->
+                <div class="flex gap-3 mt-6">
+                    <a href="https://www.facebook.com/ah5anwar" class="w-10 h-10 rounded-2xl bg-slate-50 border border-slate-100/50 flex items-center justify-center text-slate-400 hover:text-blue-600 hover:bg-blue-50 hover:border-blue-200 transition-all duration-300"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://github.com/ah5anwar" class="w-10 h-10 rounded-2xl bg-slate-50 border border-slate-100/50 flex items-center justify-center text-slate-400 hover:text-black hover:bg-blue-50 hover:border-blue-200 transition-all duration-300"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.behance.net/ah5anwar" class="w-10 h-10 rounded-2xl bg-slate-50 border border-slate-100/50 flex items-center justify-center text-slate-400 hover:text-blue-600 hover:bg-blue-50 hover:border-blue-200 transition-all duration-300"><i class="fa-brands fa-behance"></i></a>
+                    <a href="https://creativesit.com" class="w-10 h-10 rounded-2xl bg-slate-50 border border-slate-100/50 flex items-center justify-center text-slate-400 hover:text-green-600 hover:bg-blue-50 hover:border-blue-200 transition-all duration-300"><i class="fa fa-globe"></i></a>
+                </div>
+                </div>
+
+                <!-- Quick Navigation Column -->
+                <div class="col-span-1 lg:col-span-3 space-y-4">
+                    <h3 class="text-xs font-bold tracking-widest text-slate-400 uppercase">কুইক নেভিগেশন</h3>
+                    <ul class="space-y-3 text-sm font-semibold text-slate-600">
+                        <li><a href="#home" class="hover:text-blue-600 transition-colors duration-200 block sm:inline-block">&rarr; হোম পেইজ</a></li>
+                        <li><a href="#portfolio" class="hover:text-blue-600 transition-colors duration-200 block sm:inline-block">&rarr; কাজের প্রজেক্ট</a></li>
+                        <li><a href="#contact" class="hover:text-blue-600 transition-colors duration-200 block sm:inline-block">&rarr; আমার সাথে যোগাযোগ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services/Expertise Column -->
+                <div class="col-span-1 lg:col-span-3 space-y-4">
+                    <h3 class="text-xs font-bold tracking-widest text-slate-400 uppercase">সার্ভিসসমূহ</h3>
+                    <ul class="space-y-3 text-sm font-semibold text-slate-600">
+                        <li><span class="text-slate-300 hidden lg:inline">&#9671;</span> UI/UX লেআউট ডিজাইন</li>
+                        <li><span class="text-slate-300 hidden lg:inline">&#9671;</span> রেসপনসিভ ওয়েব কোডিং</li>
+                        <li><span class="text-slate-300 hidden lg:inline">&#9671;</span> API এবং ডাইনামিক ডেটা লোড</li>
+                    </ul>
+                </div>
+
+                <!-- Live Status Column -->
+                <div class="col-span-1 sm:col-span-2 lg:col-span-2 space-y-4 flex flex-col items-center sm:items-start">
+                    <h3 class="text-xs font-bold tracking-widest text-slate-400 uppercase">স্ট্যাটাস</h3>
+                    <div class="inline-flex items-center gap-2.5 bg-green-50/80 border border-green-100 px-4 py-2 rounded-2xl">
+                        <span class="relative flex h-2 w-2">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+                        </span>
+                        <span class="text-xs font-bold text-green-600">অ্যাভেইলবল</span>
+                    </div>
+                    <p class="text-[11px] text-slate-400 leading-normal max-w-xs text-center sm:text-left mt-2">আমি বর্তমানে নতুন ফ্রিল্যান্সিং বা দীর্ঘমেয়াদী প্রজেক্টের কাজের জন্য উন্মুক্ত রয়েছি।</p>
+                </div>
+
+            </div>
+
+            <!-- Bottom Copyright Divider -->
+            <div class="border-t border-slate-200/50 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-center">
+                <p class="text-slate-400 text-xs tracking-wide">
+                    &copy; 2026 Anwar Hossain সর্বস্বত্ব সংরক্ষিত।
+                </p>
+                <p class="text-slate-400 text-xs">
+                    powered by <span class="text-slate-600 font-bold">Creatives iT</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Navigation Toggle Script -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        // মেনু ওপেন/ক্লোজ টগল ফাংশন
+        menuBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const isHidden = mobileMenu.classList.contains('hidden');
+            
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                setTimeout(() => {
+                    mobileMenu.classList.remove('scale-95', 'opacity-0');
+                    mobileMenu.classList.add('scale-100', 'opacity-100');
+                }, 10);
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            } else {
+                closeMenu();
+            }
+        });
+
+        // মেনু বন্ধ করার ফাংশন
+        function closeMenu() {
+            mobileMenu.classList.remove('scale-100', 'opacity-100');
+            mobileMenu.classList.add('scale-95', 'opacity-0');
+            menuIcon.classList.remove('fa-xmark');
+            menuIcon.classList.add('fa-bars');
+            setTimeout(() => {
+                mobileMenu.classList.add('hidden');
+            }, 300);
+        }
+
+        // লিংকে ক্লিক করলে ড্রপডাউন বন্ধ হবে
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                closeMenu();
+            });
+        });
+
+        // মেনু বক্সের বাইরে ক্লিক করলে ড্রপডাউন বন্ধ হবে
+        document.addEventListener('click', (e) => {
+            if (!mobileMenu.classList.contains('hidden') && !mobileMenu.contains(e.target) && e.target !== menuBtn) {
+                closeMenu();
+            }
+        });
+    </script>
+
+</body>
+</html>
